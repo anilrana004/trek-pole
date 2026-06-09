@@ -1,0 +1,26 @@
+{
+  "overview": "Trek Pole — an editorial-magazine Himalayan trekking website with 14 trek detail pages featuring interactive elevation charts, Mapbox route maps, GSAP scroll reveals, and a full side-by-side trek comparison tool.",
+  "features": [
+    "Interactive elevation profile charts on every trek detail page",
+    "Mapbox route maps with orange polyline and start/end markers",
+    "Day-by-day altitude gain/loss bars in itinerary timelines",
+    "Full compare page: select 2-6 treks from all 14 with 25+ side-by-side parameters",
+    "Best-value column highlighting on compare table",
+    "GSAP SplitText hero text character reveals on homepage",
+    "Scroll-triggered trek strip animations and stats CountUp",
+    "Itinerary day cards animate in from alternating sides on scroll",
+    "Shareable compare URL with trek selections encoded in query params"
+  ],
+  "category": "travel",
+  "tags": [
+    "trekking",
+    "hiking",
+    "himalayas",
+    "travel",
+    "elevation-charts",
+    "mapbox",
+    "gsap",
+    "editorial"
+  ],
+  "last_updated": "2026-06-09T09:27:21.482Z"
+}
